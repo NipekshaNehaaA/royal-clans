@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.db
+*.db-journal
+callout/models/vosk-model-*/
+callout/models/*.pt
+callout/models/*.onnx
+callout/models/confusion_matrix.png
+callout/templates/*.png
+training_data/
+calibration_verify.png
+bringup_report.md
+bringup_report.json
